@@ -1,0 +1,14 @@
+{
+  "name": "reconflow-b2b-reconciliation-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ReconFlow — Full-stack MERN B2B Sales Reconciliation & Automated Audit Platform",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build",
+    "start:server": "npm --prefix server start",
+    "test": "npm --prefix server test"
+  }
+}

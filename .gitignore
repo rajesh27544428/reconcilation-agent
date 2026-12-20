@@ -1,0 +1,11 @@
+node_modules/
+server/node_modules/
+client/node_modules/
+.env
+server/.env
+client/.env
+client/dist/
+.DS_Store
+
+server/.env.txt
+*.zip
